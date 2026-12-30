@@ -1,6 +1,6 @@
 {
   "versionName": "1.2.0",
   "versionCode": 3,
-  "download_url": "https://github.com/nianjiu6688/nianjiu/releases/download/v1.2.0/default.apk",
-  "changelog": "1.2.0：\niQOO Neo6 恢复原 df.root 执行方式（bootstrap/ksud/dfroot.xml/模块全部放进 /data/user/0/com.nianjiu.elevate 私有目录，避开 /data/local/tmp 的 SELinux 执行拦截）；dfroot.ko 与 6 个 5.10.233 模块 vermagic 补上 vivo 标记；新版 ksud shim 合并 --kmi/--package-name 并在进程内 init_module + 自动授权 Nova/Ultra 多管理器。\niQOO Pad 5 改为按本机 /proc/kallsyms 动态重绑符号（不再套 PA2553 偏移），并输出 insmod/late-load/dmesg 全量诊断。\n应用内更新重写（手动跟随 302、404 弹窗显示 HTTP 状态与 URL、Releases 兜底、不自动跳浏览器）。\n液态玻璃阴影/高光增强、进度环呼吸/底栏切换/按钮按压/页面切换动画、窄屏单列自适应、启动延后网络探测、日志防刷屏、日志抽屉新增「运行命令」。"
+  "download_url": "https://ghfast.top/https://github.com/nianjiu6688/nianjiu/releases/download/v1.2.0/default.apk",
+  "changelog": "1.2.0：修复 iQOO Neo6 dfroot、iQOO Pad 5 动态重绑、应用内下载更新、UI 自适应与液态玻璃优化。"
 }
