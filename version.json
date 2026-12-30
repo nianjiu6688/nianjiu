@@ -1,6 +1,6 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 2,
-  "download_url": "https://github.com/nianjiu6688/nianjiu/releases/download/v1.1.0/NianJiuElevate-debug.apk",
-  "changelog": "1.1.0：新增 iQOO Neo6 (V2196A) 独立 dfroot 提权链路与 6 个 5.10.233 管理器模块；修复 iQOO Pad 5 (iPA2556) 机型识别与多管理器优先 SukiSU Nova；应用内下载更新并拉起系统安装器；液态玻璃界面重构（浅色白底+蓝紫玻璃、悬浮胶囊底栏、主页/设置/星标三栏、模糊/底栏/液态玻璃开关、通透—着色滑块）。"
+  "versionName": "1.2.0",
+  "versionCode": 3,
+  "download_url": "https://github.com/nianjiu6688/nianjiu/releases/download/v1.2.0/default.apk",
+  "changelog": "1.2.0：\niQOO Neo6 恢复原 df.root 执行方式（bootstrap/ksud/dfroot.xml/模块全部放进 /data/user/0/com.nianjiu.elevate 私有目录，避开 /data/local/tmp 的 SELinux 执行拦截）；dfroot.ko 与 6 个 5.10.233 模块 vermagic 补上 vivo 标记；新版 ksud shim 合并 --kmi/--package-name 并在进程内 init_module + 自动授权 Nova/Ultra 多管理器。\niQOO Pad 5 改为按本机 /proc/kallsyms 动态重绑符号（不再套 PA2553 偏移），并输出 insmod/late-load/dmesg 全量诊断。\n应用内更新重写（手动跟随 302、404 弹窗显示 HTTP 状态与 URL、Releases 兜底、不自动跳浏览器）。\n液态玻璃阴影/高光增强、进度环呼吸/底栏切换/按钮按压/页面切换动画、窄屏单列自适应、启动延后网络探测、日志防刷屏、日志抽屉新增「运行命令」。"
 }
